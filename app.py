@@ -17,7 +17,7 @@ st.set_page_config(
 # 读取题库
 # ==================================
 
-data = pd.read_csv(r"D:\学习资料\大四\毕业论文\实验\experiment_questions.csv")
+data = pd.read_csv("experiment_questions.csv")
 
 # ==================================
 # 辅助函数：将0/1转换为Pass/Fail
